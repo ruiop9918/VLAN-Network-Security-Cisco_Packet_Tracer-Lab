@@ -175,21 +175,19 @@ switchport port-security violation shutdown
 1. **Network Design & Planning**
     - เรียนรู้การวางโครงสร้างเครือข่ายให้เหมาะสมกับการใช้งานจริง
     - เข้าใจเหตุผลของการแยกเครือข่ายด้วย VLAN เพื่อลด Broadcast และเพิ่มความปลอดภัย
-    - สามารถออกแบบ Network Topology ที่ใกล้เคียงระบบองค์กรจริง
 2. **VLAN & Switch Configuration**
     - เข้าใจการทำงานของ VLAN ในระดับ Layer 2
     - สามารถตั้งค่า Access Port และ Trunk Port ได้ถูกต้อง
     - เรียนรู้การเชื่อมต่อ Switch หลายตัวด้วย Trunk Link
-    - เข้าใจปัญหาที่เกิดจาก VLAN mismatch และวิธีแก้ไข
 3. **Inter-VLAN Routing (Router-on-a-Stick)**
     - Inter-VLAN Routing (Router-on-a-Stick)
     - สามารถสร้าง Sub-interface และกำหนด `encapsulation dot1Q`
     - เข้าใจบทบาทของ Default Gateway ในแต่ละ VLAN
-    - แก้ไขปัญหา IP Overlap และ Routing Error ได้ด้วยตนเอง
 4. **IP Addressing & Subnetting**
     - ฝึกการวางแผน IP Address ให้เหมาะสมกับแต่ละ VLAN
+    - ฝึกออกเเบบ IP Address ให้กับอุปกรณ์ต่างๆ
+    - เข้าใจ IPv4 เเละ IPv6 มากขึ้น
     - เข้าใจการใช้ Subnet /24 และ /30 สำหรับ WAN Link
-    - สามารถตรวจสอบและแก้ไขปัญหา IP Conflict ได้
 5. **Network Services (Server Configuration)**
     - ตั้งค่า Server ให้ทำหน้าที่หลายบริการพร้อมกัน
         - DHCP Server
@@ -212,7 +210,7 @@ switchport port-security violation shutdown
         - `show ip route`
         - `ping`
     - เรียนรู้การวิเคราะห์ปัญหาแบบเป็นขั้นตอน (Layer by Layer)
-    - สามารถแก้ปัญหา DHCP ไม่แจก IP, VLAN ไม่สื่อสารกัน และ ACL Block Traffic ได้
+    - เรียนรู้เเละเเก้ปัญหา DHCP ไม่แจก IP, VLAN ไม่สื่อสารกัน และ ACL Block Traffic ได้
 8. **Documentation & Portfolio Skill**
     - ฝึกเขียน Documentation แบบเป็นระบบ
     - เรียนรู้การอธิบายโปรเจกต์เชิงเทคนิคให้ผู้อื่นเข้าใจ
