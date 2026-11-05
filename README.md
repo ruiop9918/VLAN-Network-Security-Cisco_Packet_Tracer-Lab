@@ -1,5 +1,7 @@
 # *VLAN Segmentation and Secure Network Design*
-### (Cisco Packet Tracer Network Portfolio)
+### (Project Cisco Packet Tracer Network For Portfolio)
+
+<img width="1268" height="507" alt="image" src="https://github.com/user-attachments/assets/4211ffee-11b5-4b3e-a8ce-cb3f390230e2" />
 
 ---
 >## 📌 Project Overview
